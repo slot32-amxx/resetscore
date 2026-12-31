@@ -6,18 +6,24 @@ Versions follow [semantic versioning](https://semver.org).
 
 ### Upgrading
 
-- PluginUpdater only reports this version: `rs_hide_chat` and `rs_announce` are gone, so replace the files by hand.
+- PluginUpdater does not install this version by itself, because `rs_hide_chat` and `rs_announce` are gone. PluginUpdater 1.1.0 or newer installs it after the command `amx_plugin_updater install resetscore 2.0.0`. Older versions only report it: update PluginUpdater first, or replace the files by hand.
 - The lines `rs_hide_chat` and `rs_announce` in `configs/plugins/resetscore.cfg` do nothing any more and do no harm. You can delete them. If `rs_hide_chat` was `1`, `/rs` is seen in the chat again.
 - The new automatic reset is on after the update, also if the existing config does not have `rs_auto_reset`. To turn it off, add `rs_auto_reset "0"` to `configs/plugins/resetscore.cfg` and change the map.
-- Replace both `resetscore.amxx` and `data/lang/resetscore.txt`: the old language file does not have the new message.
+- When updating by hand, replace both `resetscore.amxx` and `data/lang/resetscore.txt`: the old language file does not have the new message. PluginUpdater replaces both itself.
 
 ### Added
 
 - `rs_auto_reset`: when a player with the score 0:0 dies, the score is reset without `/rs`, and the player is told about it in the chat. This happens after every such death until the first frag. On by default.
 - For developers: `rs_reset_pre` and `rs_reset_post` are called for the automatic reset too, with `iAdmin` 0.
 
+### Changed
+
+- The message after a reset ends with a full stop instead of an exclamation mark.
+- German, Dutch, Spanish, Czech, Finnish, Romanian, Hungarian and Slovak messages use the polite form, Polish ones address nobody directly.
+
 ### Fixed
 
+- The descriptions of `rs_access` and `rs_sound` in a newly created config say that `0` opens the command to everyone and turns the sound off.
 - For developers: `resetscore.inc` and the README say that `iAdmin` is also 0 when `amx_resetscore` is used in the console of the server, and what happens while ResetScore is paused.
 - Long messages in Bulgarian and Macedonian are no longer cut in the console.
 

@@ -14,8 +14,7 @@ AMX Mod X plugin for Counter-Strike 1.6 that lets players reset their own score 
 - Works from the console, the chat and the team chat
 - Resets the score by itself when a player dies before the first frag
 - Admins can reset the score of another player
-- Resetting the own score can be limited to players with certain flags
-- Cooldown, sound and the tag before the messages can be changed
+- Who may reset their own score, the cooldown, the sound and the tag before the messages can be changed
 - Messages in the language of the player
 
 ## Screenshots
@@ -69,7 +68,7 @@ To try changes that are not released yet, take the [development build](https://g
 - it needs the flag `e`, which can be changed in `configs/cmdaccess.ini`;
 - admins with immunity are protected;
 - `amx_show_activity` decides whether the players see who did it;
-- every use is written to the log.
+- a reset is written to the log, together with the frags and deaths before it. Nothing is written if the score was already zero or another plugin has cancelled the reset.
 
 It does not depend on `rs_access` and `rs_cooldown`.
 
