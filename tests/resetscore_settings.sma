@@ -9,6 +9,7 @@
 #define client_print CatchActivity
 #define console_print CatchConsole
 #define client_cmd CatchSound
+#define log_amx CatchLog
 #define plugin_init StartPlugin
 #define plugin_natives SkipNatives
 
@@ -26,6 +27,7 @@ new const SCORES[][] = { { 0, 0 }, { 5, 3 }, { -2, 0 }, { 0, 4 } };
 new g_iPlayer, g_iOther, g_iBoss;
 new g_iChats[MAX_PLAYERS + 1], g_iActivities[MAX_PLAYERS + 1], g_iSounds[MAX_PLAYERS + 1];
 new g_szChat[MAX_PLAYERS + 1][192], g_szActivity[MAX_PLAYERS + 1][192], g_szConsole[192];
+new g_iLogs, g_szLog[256];
 new bool:g_bCancel;
 new g_iCase, g_iWrong;
 
@@ -282,6 +284,7 @@ public TestAdminResets()
 	}
 
 	Check(!g_iWrong, "%d combinations for a reset by an admin (%d wrong)", iTotal, g_iWrong);
+	TestConsoleReset();
 	write_file("test_results.txt", "DONE");
 	server_cmd("quit");
 }
@@ -313,14 +316,25 @@ TestAdminReset(iCase)
 	new bool:bQuiet = !g_iChats[g_iPlayer] && !g_iChats[g_iOther] && !g_iChats[g_iBoss] && !g_iSounds[g_iPlayer] && !g_iSounds[g_iOther] && !g_iSounds[g_iBoss];
 	new bool:bPlayers = IsActivity(g_iOther, !bReset ? "" : iActivity == 2 ? szNamed : (iActivity == 1 || iActivity == 3) ? szNameless : "");
 	new bool:bAdmins = IsActivity(g_iBoss, (!bReset || !iActivity) ? "" : (iActivity == 1 || iActivity == 5) ? szNameless : szNamed);
+	new bool:bLog = IsLog("Boss", bReset ? iScore : 0);
 	new bool:bCooldown = MustWait() == (COOLDOWNS[iCooldown] > 0 && iRecent);
 
-	if (!(bScore && bAnswer && bQuiet && bPlayers && bAdmins && bCooldown) && ++g_iWrong <= 5)
+	if (!(bScore && bAnswer && bQuiet && bPlayers && bAdmins && bLog && bCooldown) && ++g_iWrong <= 5)
 	{
-		Check(false, "amx_resetscore, rs_access ^"%s^", rs_cooldown %d%s, rs_sound %d, amx_show_activity %d, score %d:%d%s. Wrong:%s%s%s%s%s%s", iDenied ? "m" : "",
+		Check(false, "amx_resetscore, rs_access ^"%s^", rs_cooldown %d%s, rs_sound %d, amx_show_activity %d, score %d:%d%s. Wrong:%s%s%s%s%s%s%s", iDenied ? "m" : "",
 			COOLDOWNS[iCooldown], iRecent ? " after an own reset" : "", iSound, iActivity, SCORES[iScore][0], SCORES[iScore][1], iCancel ? ", cancelled by a plugin" : "",
-			bScore ? "" : " score", bAnswer ? "" : " answer", bQuiet ? "" : " message or sound", bPlayers ? "" : " activity for players", bAdmins ? "" : " activity for admins", bCooldown ? "" : " next try");
+			bScore ? "" : " score", bAnswer ? "" : " answer", bQuiet ? "" : " message or sound", bPlayers ? "" : " activity for players", bAdmins ? "" : " activity for admins", bLog ? "" : " log", bCooldown ? "" : " next try");
 	}
+}
+
+TestConsoleReset()
+{
+	Prepare(0, false);
+	SetScore(SCORES[2][0], SCORES[2][1]);
+	Forget();
+	server_cmd("amx_resetscore Player");
+	server_exec();
+	Check(IsScore(0, 0) && IsLog("", 2), "a reset from the console of the server is written to the log: %s", g_szLog);
 }
 
 // The player has just come to the server. If they have already used the command, it was allowed then
@@ -359,6 +373,28 @@ Forget()
 	arrayset(g_iActivities, 0, sizeof(g_iActivities));
 	arrayset(g_iSounds, 0, sizeof(g_iSounds));
 	g_szConsole[0] = EOS;
+	g_iLogs = 0;
+	g_szLog[0] = EOS;
+}
+
+// One line with who did it, to whom, and the score before. Without a score there must be no line.
+// No name stands for the console of the server
+bool:IsLog(const szAdmin[], const iScore)
+{
+	if (!iScore)
+	{
+		return !g_iLogs;
+	}
+
+	new szExpected[256], szWho[96] = "Console<0><Console><Console>";
+
+	if (szAdmin[0])
+	{
+		formatex(szWho, charsmax(szWho), "%s<%d><BOT><CT>", szAdmin, get_user_userid(g_iBoss));
+	}
+
+	formatex(szExpected, charsmax(szExpected), "^"%s^" reset the score of ^"Player<%d><BOT><CT>^" (frags %d, deaths %d)", szWho, get_user_userid(g_iPlayer), SCORES[iScore][0], SCORES[iScore][1]);
+	return g_iLogs == 1 && equal(g_szLog, szExpected);
 }
 
 // An empty text means that there must be no message
@@ -415,6 +451,12 @@ stock CatchConsole(const id, const szFormat[], any:...)
 {
 	#pragma unused id
 	vformat(g_szConsole, charsmax(g_szConsole), szFormat, 3);
+}
+
+stock CatchLog(const szFormat[], any:...)
+{
+	vformat(g_szLog, charsmax(g_szLog), szFormat, 2);
+	g_iLogs++;
 }
 
 stock CatchSound(const id, const szCommand[], any:...)
