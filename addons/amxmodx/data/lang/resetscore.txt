@@ -216,7 +216,7 @@ RS_ADMIN_RESET_1 = ADMIN: poništen je rezultat igrača %s
 RS_ADMIN_RESET_2 = ADMIN %s: poništen je rezultat igrača %s
 RS_ADMIN_DONE = Rezultat igrača %s je poništen.
 RS_ADMIN_NOTHING = Rezultat igrača %s je već nula.
-RS_ADMIN_CANCELLED = Drugi dodatak nije dopustio poništavanje rezultata igrača %s.
+RS_ADMIN_CANCELLED = Drugi plugin nije dopustio poništavanje rezultata igrača %s.
 
 [bs]
 RS_SUCCESS = Vaš rezultat je poništen.
@@ -227,7 +227,7 @@ RS_ADMIN_RESET_1 = ADMIN: poništen je rezultat igrača %s
 RS_ADMIN_RESET_2 = ADMIN %s: poništen je rezultat igrača %s
 RS_ADMIN_DONE = Rezultat igrača %s je poništen.
 RS_ADMIN_NOTHING = Rezultat igrača %s je već nula.
-RS_ADMIN_CANCELLED = Drugi dodatak nije dozvolio poništavanje rezultata igrača %s.
+RS_ADMIN_CANCELLED = Drugi plugin nije dozvolio poništavanje rezultata igrača %s.
 
 [ru]
 RS_SUCCESS = Ваш счет успешно обнулен.
@@ -266,7 +266,7 @@ RS_ADMIN_CANCELLED = Një plugin tjetër nuk lejoi rivendosjen e rezultatit të 
 RS_SUCCESS = A sua pontuação foi reposta a zero.
 RS_AUTO = A sua pontuação foi reposta a zero automaticamente.
 RS_NOTHING = A sua pontuação já está a zero.
-RS_COOLDOWN = Aguarde %d s antes de a repor novamente.
+RS_COOLDOWN = Aguarde %d s antes de repor a pontuação novamente.
 RS_ADMIN_RESET_1 = ADMIN: pontuação de %s reposta a zero
 RS_ADMIN_RESET_2 = ADMIN %s: pontuação de %s reposta a zero
 RS_ADMIN_DONE = A pontuação de %s foi reposta a zero.
