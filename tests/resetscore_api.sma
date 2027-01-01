@@ -87,9 +87,6 @@ public RunTests()
 
 	// An error stops the function that has caused it, so every call has its own task
 	set_task(0.1, "CallForNobody", 0);
-	set_task(0.2, "CallForNobody", MaxClients);
-	set_task(0.3, "CallForNobody", MaxClients + 1);
-	set_task(0.5, "ChangeMap");
 }
 
 public CallForNobody(const id)
@@ -97,7 +94,7 @@ public CallForNobody(const id)
 	g_iPre = g_iPost = g_iError = 0;
 	g_szError[0] = EOS;
 	g_bErrorExpected = true;
-	set_task(0.05, "CheckError", id);
+	set_task(0.1, "CheckError", id);
 	rs_reset_player(id);
 
 	// Never gets here if the native does what resetscore.inc says
@@ -109,10 +106,14 @@ public CheckError(const id)
 	Check(g_bErrorExpected && g_iError == AMX_ERR_NATIVE && contain(g_szError, "not connected") != -1, fmt("player %d is not connected: native is an error", id));
 	Check(!g_iPre && !g_iPost, fmt("player %d is not connected: no forwards", id));
 	g_bErrorExpected = false;
-}
 
-public ChangeMap()
-{
+	// The console, then a free slot, then a number that no player can have
+	if (id <= MaxClients)
+	{
+		set_task(0.1, "CallForNobody", id ? MaxClients + 1 : MaxClients);
+		return;
+	}
+
 	// Goes on in resetscore_admin.sma
 	server_cmd("changelevel de_inferno");
 }
