@@ -53,8 +53,8 @@ public plugin_init()
 
 	s32_init("rs_tag", "ResetScore");
 	bind_pcvar_float(create_cvar("rs_cooldown", "3.0", _, "Delay in seconds between two resets by the same player, 0 to disable", true, 0.0), g_flCooldown);
-	bind_pcvar_string(create_cvar("rs_access", "", _, "Flags from users.ini that allow to reset the own score, any of them is enough. Empty for everyone"), g_szAccess, charsmax(g_szAccess));
-	bind_pcvar_num(create_cvar("rs_sound", "1", _, "Play a sound after a reset", true, 0.0, true, 1.0), g_bSound);
+	bind_pcvar_string(create_cvar("rs_access", "", _, "Flags from users.ini that allow to reset the own score, any of them is enough. Empty or 0 for everyone"), g_szAccess, charsmax(g_szAccess));
+	bind_pcvar_num(create_cvar("rs_sound", "1", _, "Play a sound after a reset, 0 to turn it off", true, 0.0, true, 1.0), g_bSound);
 	bind_pcvar_num(create_cvar("rs_auto_reset", "1", _, "Reset the score by itself when a player with the score 0:0 dies, 0 to turn it off", true, 0.0, true, 1.0), g_bAutoReset);
 	AutoExecConfig(true, "resetscore");
 

@@ -2,7 +2,7 @@
 
 Where resetting the score has to work and how it is checked. "Bots" means the tests in this folder, which run in every pull request on Linux and Windows with AMX Mod X 1.9 and 1.10.
 
-Every reset by a bot also checks that life, team, money, health, weapons and the VIP mark stay the same, and that the scoreboard is updated once with the real team.
+On `de_dust`, `cs_office`, `as_oilrig` and `boot_camp` `resetscore_modes.sma` also checks after every reset with `rs` that life, team, money, health, weapons and the VIP mark stay the same, and that the scoreboard is updated once with the real team. The other tests check the score and what they are about.
 
 | Mode or state | Has to work | What happens | Checked by |
 | --- | --- | --- | --- |
@@ -24,6 +24,7 @@ Every reset by a bot also checks that life, team, money, health, weapons and the
 | Death with another score | Nothing to do | The score stays as the game has counted it | Bots, `de_train` |
 | Explosion of the bomb | Nothing to do | The game does not count this death, so 0:0 stays without a reset and without a message | Bots, `de_train` |
 | Reset by an admin | Yes | The name, a part of it or the userid is enough. Admins with immunity are protected | Bots, `de_inferno` |
+| Player who is not connected | No | `rs_reset_player` is an error for the plugin that has called it, nobody is told about a reset | Bots, `de_aztec` |
 | HLTV | Not relevant | HLTV has no score and sends no commands | |
 
 ## Settings together
@@ -36,5 +37,5 @@ Settings that take part in one decision are checked in every combination by `res
 | Who hears about it | The same and `rs_sound` | The sound only after a real reset and only for the player. The others get neither a message nor a sound |
 | Whether `/rs` is seen in the chat | The same | Always, whatever the answer is. The console commands never get to the chat |
 | Automatic reset after a death | `rs_auto_reset`, `rs_access`, `rs_cooldown`, a reset just before, `rs_sound`, the score before the death, a plugin that cancels the reset, a suicide or not | Only 0:0, and only if it is turned on, the player has access and no plugin cancels it. Otherwise there is no answer at all. `rs_cooldown` neither prevents it nor is started by it, `rs_sound` works as usual |
-| Reset by an admin | `amx_show_activity` and all the settings above | None of our settings matters: no waiting, no sound, and the cooldown of the player stays as it was. `amx_show_activity` decides who sees it |
+| Reset by an admin | `amx_show_activity` and all the settings above | None of our settings matters: no waiting, no sound, and the cooldown of the player stays as it was. `amx_show_activity` decides who sees it. Every real reset is written to the log with the old score, a refused one is not |
 | Tag before the messages | `rs_tag`, `chat_tag` of `slot32.ini` | `chat_tag`. Without both there are no brackets |

@@ -1,5 +1,5 @@
 [en]
-RS_SUCCESS = You have reset your score!
+RS_SUCCESS = You have reset your score.
 RS_AUTO = Your score has been reset automatically.
 RS_NOTHING = Your score is already zero.
 RS_COOLDOWN = Please wait %d sec. before the next reset.
@@ -10,10 +10,10 @@ RS_ADMIN_NOTHING = The score of %s is already zero.
 RS_ADMIN_CANCELLED = Another plugin did not allow to reset the score of %s.
 
 [de]
-RS_SUCCESS = Du hast deinen Punktestand zurückgesetzt!
-RS_AUTO = Dein Punktestand wurde automatisch zurückgesetzt.
-RS_NOTHING = Dein Punktestand ist bereits null.
-RS_COOLDOWN = Bitte warte noch %d Sek. bis zum nächsten Zurücksetzen.
+RS_SUCCESS = Sie haben Ihren Punktestand zurückgesetzt.
+RS_AUTO = Ihr Punktestand wurde automatisch zurückgesetzt.
+RS_NOTHING = Ihr Punktestand ist bereits null.
+RS_COOLDOWN = Bitte warten Sie noch %d Sek. bis zum nächsten Zurücksetzen.
 RS_ADMIN_RESET_1 = ADMIN: Punktestand von %s zurückgesetzt
 RS_ADMIN_RESET_2 = ADMIN %s: Punktestand von %s zurückgesetzt
 RS_ADMIN_DONE = Der Punktestand von %s wurde zurückgesetzt.
@@ -21,7 +21,7 @@ RS_ADMIN_NOTHING = Der Punktestand von %s ist bereits null.
 RS_ADMIN_CANCELLED = Ein anderes Plugin hat das Zurücksetzen des Punktestands von %s verhindert.
 
 [sr]
-RS_SUCCESS = Resetovali ste svoj skor!
+RS_SUCCESS = Resetovali ste svoj skor.
 RS_AUTO = Vaš skor je automatski resetovan.
 RS_NOTHING = Vaš skor je već nula.
 RS_COOLDOWN = Sačekajte %d sek. pre sledećeg resetovanja.
@@ -32,7 +32,7 @@ RS_ADMIN_NOTHING = Skor igrača %s je već nula.
 RS_ADMIN_CANCELLED = Drugi plugin nije dozvolio resetovanje skora igrača %s.
 
 [tr]
-RS_SUCCESS = Skorunuzu sıfırladınız!
+RS_SUCCESS = Skorunuzu sıfırladınız.
 RS_AUTO = Skorunuz otomatik olarak sıfırlandı.
 RS_NOTHING = Skorunuz zaten sıfır.
 RS_COOLDOWN = Tekrar sıfırlamak için %d sn. bekleyin.
@@ -43,7 +43,7 @@ RS_ADMIN_NOTHING = Skoru zaten sıfır: %s.
 RS_ADMIN_CANCELLED = Başka bir eklenti skorun sıfırlanmasına izin vermedi: %s.
 
 [fr]
-RS_SUCCESS = Vous avez réinitialisé votre score !
+RS_SUCCESS = Vous avez réinitialisé votre score.
 RS_AUTO = Votre score a été réinitialisé automatiquement.
 RS_NOTHING = Votre score est déjà à zéro.
 RS_COOLDOWN = Veuillez patienter %d s avant la prochaine réinitialisation.
@@ -54,7 +54,7 @@ RS_ADMIN_NOTHING = Le score de %s est déjà à zéro.
 RS_ADMIN_CANCELLED = Un autre plugin a empêché la réinitialisation du score de %s.
 
 [sv]
-RS_SUCCESS = Du har nollställt din poäng!
+RS_SUCCESS = Du har nollställt din poäng.
 RS_AUTO = Din poäng har nollställts automatiskt.
 RS_NOTHING = Din poäng är redan noll.
 RS_COOLDOWN = Vänta %d sek. före nästa nollställning.
@@ -65,7 +65,7 @@ RS_ADMIN_NOTHING = Poängen för %s är redan noll.
 RS_ADMIN_CANCELLED = Ett annat plugin tillät inte att poängen för %s nollställdes.
 
 [da]
-RS_SUCCESS = Du har nulstillet din score!
+RS_SUCCESS = Du har nulstillet din score.
 RS_AUTO = Din score er blevet nulstillet automatisk.
 RS_NOTHING = Din score er allerede nul.
 RS_COOLDOWN = Vent %d sek. før næste nulstilling.
@@ -76,10 +76,10 @@ RS_ADMIN_NOTHING = Scoren for %s er allerede nul.
 RS_ADMIN_CANCELLED = Et andet plugin tillod ikke at nulstille scoren for %s.
 
 [pl]
-RS_SUCCESS = Twój wynik został zresetowany!
-RS_AUTO = Twój wynik został automatycznie zresetowany.
-RS_NOTHING = Twój wynik jest już zerowy.
-RS_COOLDOWN = Poczekaj %d sek. przed kolejnym resetem.
+RS_SUCCESS = Wynik został zresetowany.
+RS_AUTO = Wynik został automatycznie zresetowany.
+RS_NOTHING = Wynik jest już zerowy.
+RS_COOLDOWN = Proszę poczekać %d sek. przed kolejnym resetem.
 RS_ADMIN_RESET_1 = ADMIN: zresetowano wynik gracza %s
 RS_ADMIN_RESET_2 = ADMIN %s: zresetowano wynik gracza %s
 RS_ADMIN_DONE = Wynik gracza %s został zresetowany.
@@ -87,9 +87,9 @@ RS_ADMIN_NOTHING = Wynik gracza %s jest już zerowy.
 RS_ADMIN_CANCELLED = Inny plugin nie pozwolił zresetować wyniku gracza %s.
 
 [nl]
-RS_SUCCESS = Je hebt je score gereset!
-RS_AUTO = Je score is automatisch gereset.
-RS_NOTHING = Je score staat al op nul.
+RS_SUCCESS = U hebt uw score gereset.
+RS_AUTO = Uw score is automatisch gereset.
+RS_NOTHING = Uw score staat al op nul.
 RS_COOLDOWN = Wacht nog %d sec. voor de volgende reset.
 RS_ADMIN_RESET_1 = ADMIN: score van %s gereset
 RS_ADMIN_RESET_2 = ADMIN %s: score van %s gereset
@@ -98,10 +98,10 @@ RS_ADMIN_NOTHING = De score van %s staat al op nul.
 RS_ADMIN_CANCELLED = Een andere plugin stond het resetten van de score van %s niet toe.
 
 [es]
-RS_SUCCESS = ¡Has reiniciado tu puntuación!
-RS_AUTO = Tu puntuación se ha reiniciado automáticamente.
-RS_NOTHING = Tu puntuación ya está a cero.
-RS_COOLDOWN = Espera %d s antes del próximo reinicio.
+RS_SUCCESS = Ha reiniciado su puntuación.
+RS_AUTO = Su puntuación se ha reiniciado automáticamente.
+RS_NOTHING = Su puntuación ya está a cero.
+RS_COOLDOWN = Espere %d s antes del próximo reinicio.
 RS_ADMIN_RESET_1 = ADMIN: puntuación de %s reiniciada
 RS_ADMIN_RESET_2 = ADMIN %s: puntuación de %s reiniciada
 RS_ADMIN_DONE = La puntuación de %s se ha reiniciado.
@@ -109,7 +109,7 @@ RS_ADMIN_NOTHING = La puntuación de %s ya está a cero.
 RS_ADMIN_CANCELLED = Otro plugin no permitió reiniciar la puntuación de %s.
 
 [bp]
-RS_SUCCESS = Você zerou a sua pontuação!
+RS_SUCCESS = Você zerou a sua pontuação.
 RS_AUTO = Sua pontuação foi zerada automaticamente.
 RS_NOTHING = Sua pontuação já está zerada.
 RS_COOLDOWN = Aguarde %d s antes de zerar novamente.
@@ -120,10 +120,10 @@ RS_ADMIN_NOTHING = A pontuação de %s já está zerada.
 RS_ADMIN_CANCELLED = Outro plugin não permitiu zerar a pontuação de %s.
 
 [cz]
-RS_SUCCESS = Tvé skóre bylo vynulováno!
-RS_AUTO = Tvé skóre bylo automaticky vynulováno.
-RS_NOTHING = Tvé skóre už je nulové.
-RS_COOLDOWN = Počkej %d s před dalším vynulováním.
+RS_SUCCESS = Vaše skóre bylo vynulováno.
+RS_AUTO = Vaše skóre bylo automaticky vynulováno.
+RS_NOTHING = Vaše skóre už je nulové.
+RS_COOLDOWN = Počkejte %d s před dalším vynulováním.
 RS_ADMIN_RESET_1 = ADMIN: vynulováno skóre hráče %s
 RS_ADMIN_RESET_2 = ADMIN %s: vynulováno skóre hráče %s
 RS_ADMIN_DONE = Skóre hráče %s bylo vynulováno.
@@ -131,10 +131,10 @@ RS_ADMIN_NOTHING = Skóre hráče %s už je nulové.
 RS_ADMIN_CANCELLED = Jiný plugin nedovolil vynulovat skóre hráče %s.
 
 [fi]
-RS_SUCCESS = Nollasit pisteesi!
-RS_AUTO = Pisteesi nollattiin automaattisesti.
-RS_NOTHING = Pisteesi ovat jo nollassa.
-RS_COOLDOWN = Odota %d s ennen seuraavaa nollausta.
+RS_SUCCESS = Nollasitte pisteenne.
+RS_AUTO = Pisteenne nollattiin automaattisesti.
+RS_NOTHING = Pisteenne ovat jo nollassa.
+RS_COOLDOWN = Odottakaa %d s ennen seuraavaa nollausta.
 RS_ADMIN_RESET_1 = ADMIN: nollatut pisteet: %s
 RS_ADMIN_RESET_2 = ADMIN %s: nollatut pisteet: %s
 RS_ADMIN_DONE = Pisteet nollattu: %s.
@@ -142,7 +142,7 @@ RS_ADMIN_NOTHING = Pisteet ovat jo nollassa: %s.
 RS_ADMIN_CANCELLED = Toinen lisäosa ei sallinut pisteiden nollausta: %s.
 
 [bg]
-RS_SUCCESS = Резултатът ви е нулиран!
+RS_SUCCESS = Резултатът ви е нулиран.
 RS_AUTO = Резултатът ви е нулиран автоматично.
 RS_NOTHING = Резултатът ви вече е нула.
 RS_COOLDOWN = Изчакайте %d сек. преди следващото нулиране.
@@ -153,10 +153,10 @@ RS_ADMIN_NOTHING = Резултатът на %s вече е нула.
 RS_ADMIN_CANCELLED = Друг плъгин не позволи нулиране за %s.
 
 [ro]
-RS_SUCCESS = Ți-ai resetat scorul!
-RS_AUTO = Scorul tău a fost resetat automat.
-RS_NOTHING = Scorul tău este deja zero.
-RS_COOLDOWN = Așteaptă %d sec. până la următoarea resetare.
+RS_SUCCESS = V-ați resetat scorul.
+RS_AUTO = Scorul dumneavoastră a fost resetat automat.
+RS_NOTHING = Scorul dumneavoastră este deja zero.
+RS_COOLDOWN = Așteptați %d sec. până la următoarea resetare.
 RS_ADMIN_RESET_1 = ADMIN: scorul lui %s a fost resetat
 RS_ADMIN_RESET_2 = ADMIN %s: scorul lui %s a fost resetat
 RS_ADMIN_DONE = Scorul lui %s a fost resetat.
@@ -164,10 +164,10 @@ RS_ADMIN_NOTHING = Scorul lui %s este deja zero.
 RS_ADMIN_CANCELLED = Alt plugin nu a permis resetarea scorului lui %s.
 
 [hu]
-RS_SUCCESS = Lenulláztad a pontszámodat!
-RS_AUTO = A pontszámod automatikusan lenullázódott.
-RS_NOTHING = A pontszámod már nulla.
-RS_COOLDOWN = Várj még %d mp-et a következő nullázásig.
+RS_SUCCESS = Ön lenullázta a pontszámát.
+RS_AUTO = Az Ön pontszáma automatikusan lenullázódott.
+RS_NOTHING = Az Ön pontszáma már nulla.
+RS_COOLDOWN = Várjon még %d mp-et a következő nullázásig.
 RS_ADMIN_RESET_1 = ADMIN: %s pontszáma lenullázva
 RS_ADMIN_RESET_2 = ADMIN %s: %s pontszáma lenullázva
 RS_ADMIN_DONE = %s pontszáma lenullázva.
@@ -175,7 +175,7 @@ RS_ADMIN_NOTHING = %s pontszáma már nulla.
 RS_ADMIN_CANCELLED = Egy másik plugin nem engedte lenullázni %s pontszámát.
 
 [lt]
-RS_SUCCESS = Jūsų rezultatas anuliuotas!
+RS_SUCCESS = Jūsų rezultatas anuliuotas.
 RS_AUTO = Jūsų rezultatas automatiškai anuliuotas.
 RS_NOTHING = Jūsų rezultatas jau yra nulinis.
 RS_COOLDOWN = Palaukite %d sek. prieš kitą anuliavimą.
@@ -186,10 +186,10 @@ RS_ADMIN_NOTHING = Žaidėjo %s rezultatas jau yra nulinis.
 RS_ADMIN_CANCELLED = Kitas įskiepis neleido anuliuoti žaidėjo %s rezultato.
 
 [sk]
-RS_SUCCESS = Tvoje skóre bolo vynulované!
-RS_AUTO = Tvoje skóre bolo automaticky vynulované.
-RS_NOTHING = Tvoje skóre je už nulové.
-RS_COOLDOWN = Počkaj %d s pred ďalším vynulovaním.
+RS_SUCCESS = Vaše skóre bolo vynulované.
+RS_AUTO = Vaše skóre bolo automaticky vynulované.
+RS_NOTHING = Vaše skóre je už nulové.
+RS_COOLDOWN = Počkajte %d s pred ďalším vynulovaním.
 RS_ADMIN_RESET_1 = ADMIN: vynulované skóre hráča %s
 RS_ADMIN_RESET_2 = ADMIN %s: vynulované skóre hráča %s
 RS_ADMIN_DONE = Skóre hráča %s bolo vynulované.
@@ -197,7 +197,7 @@ RS_ADMIN_NOTHING = Skóre hráča %s je už nulové.
 RS_ADMIN_CANCELLED = Iný plugin nedovolil vynulovať skóre hráča %s.
 
 [mk]
-RS_SUCCESS = Вашиот резултат е ресетиран!
+RS_SUCCESS = Вашиот резултат е ресетиран.
 RS_AUTO = Вашиот резултат е автоматски ресетиран.
 RS_NOTHING = Вашиот резултат веќе е нула.
 RS_COOLDOWN = Почекајте %d сек. пред следното ресетирање.
@@ -208,7 +208,7 @@ RS_ADMIN_NOTHING = Резултатот на %s веќе е нула.
 RS_ADMIN_CANCELLED = Друг плагин не дозволи ресетирање за %s.
 
 [hr]
-RS_SUCCESS = Vaš rezultat je poništen!
+RS_SUCCESS = Vaš rezultat je poništen.
 RS_AUTO = Vaš rezultat je automatski poništen.
 RS_NOTHING = Vaš rezultat je već nula.
 RS_COOLDOWN = Pričekajte %d s prije sljedećeg poništavanja.
@@ -216,10 +216,10 @@ RS_ADMIN_RESET_1 = ADMIN: poništen je rezultat igrača %s
 RS_ADMIN_RESET_2 = ADMIN %s: poništen je rezultat igrača %s
 RS_ADMIN_DONE = Rezultat igrača %s je poništen.
 RS_ADMIN_NOTHING = Rezultat igrača %s je već nula.
-RS_ADMIN_CANCELLED = Drugi dodatak nije dopustio poništavanje rezultata igrača %s.
+RS_ADMIN_CANCELLED = Drugi plugin nije dopustio poništavanje rezultata igrača %s.
 
 [bs]
-RS_SUCCESS = Vaš rezultat je poništen!
+RS_SUCCESS = Vaš rezultat je poništen.
 RS_AUTO = Vaš rezultat je automatski poništen.
 RS_NOTHING = Vaš rezultat je već nula.
 RS_COOLDOWN = Sačekajte %d s prije sljedećeg poništavanja.
@@ -227,10 +227,10 @@ RS_ADMIN_RESET_1 = ADMIN: poništen je rezultat igrača %s
 RS_ADMIN_RESET_2 = ADMIN %s: poništen je rezultat igrača %s
 RS_ADMIN_DONE = Rezultat igrača %s je poništen.
 RS_ADMIN_NOTHING = Rezultat igrača %s je već nula.
-RS_ADMIN_CANCELLED = Drugi dodatak nije dozvolio poništavanje rezultata igrača %s.
+RS_ADMIN_CANCELLED = Drugi plugin nije dozvolio poništavanje rezultata igrača %s.
 
 [ru]
-RS_SUCCESS = Ваш счет успешно обнулен!
+RS_SUCCESS = Ваш счет успешно обнулен.
 RS_AUTO = Ваш счет автоматически сброшен.
 RS_NOTHING = Ваш счет уже равен нулю.
 RS_COOLDOWN = Подождите %d сек. перед следующим сбросом.
@@ -241,7 +241,7 @@ RS_ADMIN_NOTHING = Счет игрока %s уже равен нулю.
 RS_ADMIN_CANCELLED = Другой плагин не разрешил сбросить счет игрока %s.
 
 [cn]
-RS_SUCCESS = 您的分数已重置！
+RS_SUCCESS = 您的分数已重置。
 RS_AUTO = 您的分数已自动重置。
 RS_NOTHING = 您的分数已经是零。
 RS_COOLDOWN = 请等待 %d 秒后再重置。
@@ -252,7 +252,7 @@ RS_ADMIN_NOTHING = %s 的分数已经是零。
 RS_ADMIN_CANCELLED = 另一个插件不允许重置 %s 的分数。
 
 [al]
-RS_SUCCESS = Rezultati juaj u rivendos në zero!
+RS_SUCCESS = Rezultati juaj u rivendos në zero.
 RS_AUTO = Rezultati juaj u rivendos automatikisht në zero.
 RS_NOTHING = Rezultati juaj është tashmë zero.
 RS_COOLDOWN = Prisni %d sek. para rivendosjes së radhës.
@@ -263,10 +263,10 @@ RS_ADMIN_NOTHING = Rezultati i %s është tashmë zero.
 RS_ADMIN_CANCELLED = Një plugin tjetër nuk lejoi rivendosjen e rezultatit të %s.
 
 [pt]
-RS_SUCCESS = A sua pontuação foi reposta a zero!
+RS_SUCCESS = A sua pontuação foi reposta a zero.
 RS_AUTO = A sua pontuação foi reposta a zero automaticamente.
 RS_NOTHING = A sua pontuação já está a zero.
-RS_COOLDOWN = Aguarde %d s antes de a repor novamente.
+RS_COOLDOWN = Aguarde %d s antes de repor a pontuação novamente.
 RS_ADMIN_RESET_1 = ADMIN: pontuação de %s reposta a zero
 RS_ADMIN_RESET_2 = ADMIN %s: pontuação de %s reposta a zero
 RS_ADMIN_DONE = A pontuação de %s foi reposta a zero.
