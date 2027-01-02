@@ -17,7 +17,7 @@
 #endif
 
 new const PLUGIN_NAME[] = "ResetScore";
-new const PLUGIN_VERSION[] = "1.2.0";
+new const PLUGIN_VERSION[] = "2.0.0";
 new const PLUGIN_AUTHOR[] = "belomaxorka";
 
 new const SOUND_RESET[] = "buttons/blip1.wav";
