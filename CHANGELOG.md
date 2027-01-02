@@ -2,7 +2,7 @@
 
 Versions follow [semantic versioning](https://semver.org).
 
-## Unreleased
+## 2.0.0 - 2027-01-02
 
 ### Upgrading
 
@@ -26,6 +26,8 @@ Versions follow [semantic versioning](https://semver.org).
 - The descriptions of `rs_access` and `rs_sound` in a newly created config say that `0` opens the command to everyone and turns the sound off.
 - For developers: `resetscore.inc` and the README say that `iAdmin` is also 0 when `amx_resetscore` is used in the console of the server, and what happens while ResetScore is paused.
 - Long messages in Bulgarian and Macedonian are no longer cut in the console.
+- A long `rs_tag` is no longer cut in the middle of a letter.
+- A setting on the first line of `configs/slot32.ini` works when Notepad has saved the file as UTF-8 with BOM.
 
 ### Removed
 
