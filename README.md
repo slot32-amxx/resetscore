@@ -133,6 +133,8 @@ public rs_reset_pre(const id, const iAdmin)
 
 All messages are in `addons/amxmodx/data/lang/resetscore.txt`. Corrections and new languages are welcome, see [CONTRIBUTING.md](CONTRIBUTING.md#translations).
 
+To change a text or add a language only on your server, write it to the new file `resetscore_custom.txt` next to it. An update replaces `resetscore.txt`, but never your file. The format is [described on the website](https://slot32-amxx.github.io/settings/).
+
 ## Building
 
 Builds, tests and releases are automated, see [CONTRIBUTING.md](CONTRIBUTING.md).

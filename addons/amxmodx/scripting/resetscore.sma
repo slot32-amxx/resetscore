@@ -12,8 +12,8 @@
 
 #pragma semicolon 1
 
-#if S32_VERSION < 10200
-	#error This plugin needs slot32.inc 1.2.0 or newer
+#if S32_VERSION < 10500
+	#error This plugin needs slot32.inc 1.5.0 or newer
 #endif
 
 new const PLUGIN_NAME[] = "ResetScore";
@@ -43,7 +43,7 @@ public plugin_init()
 {
 	register_plugin(PLUGIN_NAME, PLUGIN_VERSION, PLUGIN_AUTHOR);
 	register_dictionary("common.txt");
-	register_dictionary("resetscore.txt");
+	s32_register_dictionary("resetscore.txt");
 
 	register_clcmd("resetscore", "CmdConsole");
 	register_clcmd("rs", "CmdConsole");
